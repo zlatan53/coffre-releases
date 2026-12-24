@@ -2,6 +2,10 @@
 
 Coffre local pour Windows : mots de passe, photos et documents, chiffrés sur le disque (Argon2id et AES-256-GCM). L'appli ne se connecte jamais à Internet.
 
+![Les mots de passe dans Coffre (données d'exemple)](images/mots-de-passe.png)
+
+![Les photos dans Coffre (images d'exemple)](images/photos.png)
+
 ## Installer
 
 Télécharger `CoffreSetup.exe` depuis la [dernière version](https://github.com/zlatan53/coffre-releases/releases/latest), puis le lancer.
